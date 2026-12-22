@@ -1,0 +1,6 @@
+{
+  "_comment": "Zones you measured yourself. The numbers below show the format only and are NOT TikTok's: measure the safe zone file that matches your caption length and format, then replace them.",
+  "tiktok-infeed": [
+    {"reference": [1080, 1920], "unit": "px", "insets": {"top": 250, "right": 180, "bottom": 600, "left": 60}, "basis": "illustrative"}
+  ]
+}

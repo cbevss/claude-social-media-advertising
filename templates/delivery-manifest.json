@@ -1,0 +1,20 @@
+{
+  "campaign": "tidewell-refill",
+  "deliverables": [
+    {
+      "file": "exports/tidewell-refill_uk_h1-c1_meta-instagram-reels_9x16_6s_v01.mp4",
+      "placements": ["meta-instagram-reels", "youtube-shorts"],
+      "captions": "exports/tidewell-refill_uk_h1-c1.srt",
+      "elements": "elements.json",
+      "copy": {"primary_text": "One bottle, refilled at home."}
+    }
+  ],
+  "manual_checks": {
+    "sound_off_review": false,
+    "claims_substantiated": false,
+    "rights_cleared": false,
+    "platform_policy": false,
+    "destination_tested": false,
+    "platform_preview": false
+  }
+}

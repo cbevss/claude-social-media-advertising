@@ -1,0 +1,1516 @@
+{
+ "schema": "ad-placements/1",
+ "checked": "2026-12-22",
+ "units": "Bytes are decimal (1 GB = 1,000,000,000). Durations in seconds. 'required' = published limit (FAIL); 'recommended' = published recommendation (WARN).",
+ "sources": {
+  "meta-ig-reels": {
+   "url": "https://www.facebook.com/business/ads-guide/update/video/instagram-reels",
+   "title": "Meta ads guide: Instagram Reels video",
+   "checked": "2026-12-22",
+   "read_as": "fetch tool extraction"
+  },
+  "meta-fb-reels": {
+   "url": "https://www.facebook.com/business/ads-guide/update/video/facebook-facebook-reels",
+   "title": "Meta ads guide: Facebook Reels video",
+   "checked": "2026-12-22",
+   "read_as": "fetch tool extraction"
+  },
+  "meta-ig-stories": {
+   "url": "https://www.facebook.com/business/ads-guide/update/video/instagram-story",
+   "title": "Meta ads guide: Instagram Stories video",
+   "checked": "2026-12-22",
+   "read_as": "fetch tool extraction"
+  },
+  "meta-fb-stories": {
+   "url": "https://www.facebook.com/business/ads-guide/update/video/facebook-story",
+   "title": "Meta ads guide: Facebook Stories video",
+   "checked": "2026-12-22",
+   "read_as": "fetch tool extraction"
+  },
+  "meta-ig-feed": {
+   "url": "https://www.facebook.com/business/ads-guide/update/video/instagram-feed",
+   "title": "Meta ads guide: Instagram Feed video",
+   "checked": "2026-12-22",
+   "read_as": "fetch tool extraction"
+  },
+  "meta-fb-feed": {
+   "url": "https://www.facebook.com/business/ads-guide/update/video/facebook-feed",
+   "title": "Meta ads guide: Facebook Feed video",
+   "checked": "2026-12-22",
+   "read_as": "page text"
+  },
+  "tiktok-infeed": {
+   "url": "https://ads.tiktok.com/help/article/tiktok-auction-in-feed-ads",
+   "title": "TikTok: Auction In-Feed Ads",
+   "checked": "2026-12-22",
+   "read_as": "fetch tool extraction",
+   "page_date": "June 2026"
+  },
+  "tiktok-policy": {
+   "url": "https://ads.tiktok.com/help/article/tiktok-ads-policy-ad-format-and-functionality",
+   "title": "TikTok ad policy: ad format and functionality",
+   "checked": "2026-12-22",
+   "read_as": "fetch tool extraction",
+   "page_date": "April 2026"
+  },
+  "google-specs": {
+   "url": "https://support.google.com/google-ads/answer/17091270?hl=en",
+   "title": "Google Ads Help: video ads specs",
+   "checked": "2026-12-22",
+   "read_as": "page text"
+  },
+  "youtube-formats": {
+   "url": "https://support.google.com/youtube/answer/2375464?hl=en",
+   "title": "YouTube Help: about video ad formats",
+   "checked": "2026-12-22",
+   "read_as": "page text"
+  },
+  "youtube-safezones": {
+   "url": "https://services.google.com/fh/files/misc/universalsafezones-youtube.pdf",
+   "title": "Google: universal video ad safe zones for YouTube (PDF)",
+   "checked": "2026-12-22",
+   "read_as": "figures read from the diagrams embedded in the PDF"
+  },
+  "linkedin-video": {
+   "url": "https://www.linkedin.com/help/lms/answer/a424737",
+   "title": "LinkedIn Help: video ads advertising specifications",
+   "checked": "2026-12-22",
+   "read_as": "page text",
+   "page_date": "shown as 5 months before the check"
+  },
+  "snap-single": {
+   "url": "https://businesshelp.snapchat.com/s/article/top-snap-specs?language=en_US",
+   "title": "Snapchat: Single Image or Video specifications",
+   "checked": "2026-12-22",
+   "read_as": "page text"
+  },
+  "snap-story": {
+   "url": "https://businesshelp.snapchat.com/s/article/story-ad-specs?language=en_US",
+   "title": "Snapchat: Story Ad specifications",
+   "checked": "2026-12-22",
+   "read_as": "page text"
+  },
+  "snap-app": {
+   "url": "https://businesshelp.snapchat.com/en-US/a/specs-app-install",
+   "title": "Snapchat: App Install specifications",
+   "checked": "2026-12-22",
+   "read_as": "page text"
+  },
+  "snap-collection": {
+   "url": "https://businesshelp.snapchat.com/s/article/collection-ad-specs?language=en_US",
+   "title": "Snapchat: Collection Ad specifications",
+   "checked": "2026-12-22",
+   "read_as": "page text"
+  },
+  "snap-safezones": {
+   "url": "https://businesshelp.snapchat.com/s/article/safe-zones?language=en_US",
+   "title": "Snapchat: Safe Zones for Ads on Snapchat",
+   "checked": "2026-12-22",
+   "read_as": "page text and the percentages printed in its diagram"
+  },
+  "pinterest-specs": {
+   "url": "https://help.pinterest.com/en/business/article/pinterest-product-specs",
+   "title": "Pinterest: product specs",
+   "checked": "2026-12-22",
+   "read_as": "page text"
+  },
+  "pinterest-pin": {
+   "url": "https://help.pinterest.com/en/article/review-pin-specs",
+   "title": "Pinterest: review Pin specs",
+   "checked": "2026-12-22",
+   "read_as": "page text"
+  },
+  "x-ads-api": {
+   "url": "https://docs.x.com/x-ads-api/creatives",
+   "title": "X Ads API: creatives",
+   "checked": "2026-12-22",
+   "read_as": "Markdown source of the page"
+  }
+ },
+ "placements": [
+  {
+   "id": "meta-instagram-reels",
+   "platform": "meta",
+   "name": "Instagram Reels video ad",
+   "sources": [
+    "meta-ig-reels"
+   ],
+   "required": {
+    "max_bytes": 4000000000,
+    "max_duration_s": 900,
+    "min_width": 250,
+    "min_width_for_long": {
+     "from_s": 30,
+     "width": 500
+    }
+   },
+   "recommended": {
+    "containers": [
+     "mp4",
+     "mov"
+    ],
+    "video_codecs": [
+     "h264"
+    ],
+    "audio_codecs": [
+     "aac"
+    ],
+    "audio_channels": 2,
+    "min_audio_kbps": 128,
+    "fixed_frame_rate": true,
+    "progressive": true,
+    "square_pixels": true,
+    "no_edit_lists": true,
+    "ratios": [
+     "9:16"
+    ]
+   },
+   "safe_zones": [
+    {
+     "reference": [
+      1080,
+      1920
+     ],
+     "unit": "percent",
+     "insets": {
+      "top": 14,
+      "right": 6,
+      "bottom": 35,
+      "left": 6
+     },
+     "basis": "published",
+     "source": "meta-ig-reels"
+    }
+   ],
+   "text_limits": {
+    "primary_text": {
+     "max": 44,
+     "level": "recommended"
+    }
+   },
+   "notes": [
+    "The page lists media with a GIF among things Reels ads should not contain."
+   ],
+   "info": {
+    "resolution": [
+     1440,
+     2560
+    ]
+   }
+  },
+  {
+   "id": "meta-facebook-reels",
+   "platform": "meta",
+   "name": "Facebook Reels video ad",
+   "sources": [
+    "meta-fb-reels"
+   ],
+   "required": {
+    "max_bytes": 4000000000
+   },
+   "recommended": {
+    "containers": [
+     "mp4",
+     "mov",
+     "gif"
+    ],
+    "video_codecs": [
+     "h264"
+    ],
+    "audio_codecs": [
+     "aac"
+    ],
+    "audio_channels": 2,
+    "min_audio_kbps": 128,
+    "fixed_frame_rate": true,
+    "progressive": true,
+    "square_pixels": true,
+    "no_edit_lists": true,
+    "ratios": [
+     "9:16"
+    ]
+   },
+   "safe_zones": [
+    {
+     "reference": [
+      1080,
+      1920
+     ],
+     "unit": "percent",
+     "insets": {
+      "top": 14,
+      "right": 6,
+      "bottom": 35,
+      "left": 6
+     },
+     "basis": "published",
+     "source": "meta-fb-reels"
+    }
+   ],
+   "text_limits": {
+    "primary_text": {
+     "max": 40,
+     "level": "recommended"
+    },
+    "headline": {
+     "max": 55,
+     "level": "recommended"
+    }
+   },
+   "notes": [
+    "The ads guide states no maximum duration. Meta's Marketing API Reels page separately limits eligible reels to under 90 seconds; check which flow you use."
+   ],
+   "info": {
+    "resolution": [
+     1440,
+     2560
+    ]
+   }
+  },
+  {
+   "id": "meta-instagram-stories",
+   "platform": "meta",
+   "name": "Instagram Stories video ad",
+   "sources": [
+    "meta-ig-stories"
+   ],
+   "required": {
+    "max_bytes": 4000000000,
+    "min_duration_s": 1,
+    "max_duration_s": 3600,
+    "min_width": 250
+   },
+   "recommended": {
+    "containers": [
+     "mp4",
+     "mov",
+     "gif"
+    ],
+    "video_codecs": [
+     "h264"
+    ],
+    "audio_codecs": [
+     "aac"
+    ],
+    "audio_channels": 2,
+    "min_audio_kbps": 128,
+    "fixed_frame_rate": true,
+    "progressive": true,
+    "square_pixels": true,
+    "no_edit_lists": true,
+    "ratios": [
+     "9:16"
+    ],
+    "ratio_tolerance_pct": 1
+   },
+   "safe_zones": [
+    {
+     "reference": [
+      1080,
+      1920
+     ],
+     "unit": "percent",
+     "insets": {
+      "top": 14,
+      "right": 6,
+      "bottom": 35,
+      "left": 6
+     },
+     "basis": "published",
+     "source": "meta-ig-stories"
+    }
+   ],
+   "text_limits": {
+    "primary_text": {
+     "max": 125,
+     "level": "recommended"
+    }
+   },
+   "notes": [
+    "Videos under 16 seconds play in one card; longer ones may be split across cards."
+   ],
+   "info": {
+    "resolution": [
+     1440,
+     2560
+    ]
+   }
+  },
+  {
+   "id": "meta-facebook-stories",
+   "platform": "meta",
+   "name": "Facebook Stories video ad",
+   "sources": [
+    "meta-fb-stories"
+   ],
+   "required": {
+    "max_bytes": 4000000000,
+    "min_duration_s": 1,
+    "max_duration_s": 180,
+    "min_width": 250
+   },
+   "recommended": {
+    "containers": [
+     "mp4",
+     "mov",
+     "gif"
+    ],
+    "video_codecs": [
+     "h264"
+    ],
+    "audio_codecs": [
+     "aac"
+    ],
+    "audio_channels": 2,
+    "min_audio_kbps": 128,
+    "fixed_frame_rate": true,
+    "progressive": true,
+    "square_pixels": true,
+    "no_edit_lists": true,
+    "ratios": [
+     "9:16"
+    ],
+    "ratio_tolerance_pct": 1
+   },
+   "safe_zones": [
+    {
+     "reference": [
+      1080,
+      1920
+     ],
+     "unit": "percent",
+     "insets": {
+      "top": 14,
+      "right": 6,
+      "bottom": 35,
+      "left": 6
+     },
+     "basis": "published",
+     "source": "meta-fb-stories"
+    }
+   ],
+   "text_limits": {
+    "primary_text": {
+     "max": 125,
+     "level": "recommended"
+    },
+    "headline": {
+     "max": 40,
+     "level": "recommended"
+    }
+   },
+   "notes": [],
+   "info": {
+    "resolution": [
+     1440,
+     2560
+    ]
+   }
+  },
+  {
+   "id": "meta-instagram-feed",
+   "platform": "meta",
+   "name": "Instagram Feed video ad",
+   "sources": [
+    "meta-ig-feed"
+   ],
+   "required": {
+    "max_bytes": 4000000000,
+    "min_duration_s": 1,
+    "max_duration_s": 3600,
+    "min_width": 250
+   },
+   "recommended": {
+    "containers": [
+     "mp4",
+     "mov",
+     "gif"
+    ],
+    "video_codecs": [
+     "h264"
+    ],
+    "audio_codecs": [
+     "aac"
+    ],
+    "audio_channels": 2,
+    "min_audio_kbps": 128,
+    "fixed_frame_rate": true,
+    "progressive": true,
+    "square_pixels": true,
+    "no_edit_lists": true,
+    "ratios": [
+     "9:16"
+    ],
+    "ratio_tolerance_pct": 1
+   },
+   "safe_zones": [],
+   "text_limits": {
+    "primary_text": {
+     "max": 125,
+     "level": "recommended"
+    },
+    "hashtags": {
+     "max": 30,
+     "level": "recommended"
+    }
+   },
+   "notes": [
+    "The ads guide page recommends 9:16 at 1080 x 1920; the Facebook Feed page recommends 4:5. Feed placements may display a crop, so keep essentials central. No safe zone is published for feed video."
+   ],
+   "info": {
+    "resolution": [
+     1080,
+     1920
+    ]
+   }
+  },
+  {
+   "id": "meta-facebook-feed",
+   "platform": "meta",
+   "name": "Facebook Feed video ad",
+   "sources": [
+    "meta-fb-feed"
+   ],
+   "required": {
+    "max_bytes": 4000000000,
+    "min_duration_s": 1,
+    "max_duration_s": 14460,
+    "min_width": 120,
+    "min_height": 120
+   },
+   "recommended": {
+    "containers": [
+     "mp4",
+     "mov",
+     "gif"
+    ],
+    "video_codecs": [
+     "h264"
+    ],
+    "audio_codecs": [
+     "aac"
+    ],
+    "audio_channels": 2,
+    "min_audio_kbps": 128,
+    "fixed_frame_rate": true,
+    "progressive": true,
+    "square_pixels": true,
+    "no_edit_lists": true,
+    "ratios": [
+     "4:5"
+    ]
+   },
+   "safe_zones": [],
+   "text_limits": {
+    "primary_text": {
+     "max": 150,
+     "level": "recommended"
+    },
+    "headline": {
+     "max": 27,
+     "level": "recommended"
+    }
+   },
+   "notes": [
+    "No safe zone is published for feed video."
+   ],
+   "info": {
+    "resolution": [
+     1440,
+     1800
+    ]
+   }
+  },
+  {
+   "id": "tiktok-infeed",
+   "platform": "tiktok",
+   "name": "TikTok auction In-Feed ad (non-Spark)",
+   "sources": [
+    "tiktok-infeed",
+    "tiktok-policy"
+   ],
+   "required": {
+    "containers": [
+     "mp4",
+     "mov",
+     "mpeg",
+     "3gp",
+     "avi"
+    ],
+    "ratios": [
+     "9:16",
+     "16:9",
+     "1:1"
+    ],
+    "min_size_by_ratio": {
+     "9:16": [
+      540,
+      960
+     ],
+     "16:9": [
+      960,
+      540
+     ],
+     "1:1": [
+      640,
+      640
+     ]
+    },
+    "max_bytes": 500000000,
+    "max_duration_s": 600,
+    "min_video_kbps": 516,
+    "audio_required": true
+   },
+   "recommended": {
+    "ratios": [
+     "9:16"
+    ],
+    "min_duration_s": 5,
+    "max_duration_s": 60,
+    "max_static_fraction": 0.5
+   },
+   "safe_zones": [],
+   "text_limits": {
+    "display_name": {
+     "max": 20,
+     "level": "required"
+    }
+   },
+   "notes": [
+    "Two official pages disagree on length: the format page says up to 10 minutes, the ad policy says 5 to 60 seconds. Outside 5 to 60 s is reported as a warning.",
+    "TikTok publishes downloadable safe zone files that vary with caption length and format, not fixed margins. Measure the file that matches your ad and supply it with --zones.",
+    "The display name limit is 10 characters in Chinese, Japanese and Korean."
+   ],
+   "info": {}
+  },
+  {
+   "id": "youtube-instream-skippable",
+   "platform": "youtube",
+   "name": "YouTube skippable in-stream ad",
+   "sources": [
+    "google-specs",
+    "youtube-formats",
+    "youtube-safezones"
+   ],
+   "required": {
+    "containers": [
+     "mp4",
+     "mov",
+     "mpeg",
+     "avi",
+     "wmv",
+     "flv",
+     "webm",
+     "3gp",
+     "mpg"
+    ],
+    "max_bytes": 256000000000
+   },
+   "recommended": {
+    "ratios": [
+     "16:9",
+     "9:16",
+     "1:1"
+    ],
+    "max_duration_s": 180
+   },
+   "safe_zones": [
+    {
+     "reference": [
+      1920,
+      1080
+     ],
+     "unit": "px",
+     "insets": {
+      "top": 38,
+      "right": 152,
+      "bottom": 143,
+      "left": 38
+     },
+     "basis": "published",
+     "source": "youtube-safezones",
+     "notches": [
+      {
+       "x": 0,
+       "y": 0,
+       "w": 352,
+       "h": 166
+      },
+      {
+       "x": 1487,
+       "y": 0,
+       "w": 433,
+       "h": 133
+      },
+      {
+       "x": 0,
+       "y": 743,
+       "w": 856,
+       "h": 337
+      },
+      {
+       "x": 1262,
+       "y": 890,
+       "w": 658,
+       "h": 190
+      },
+      {
+       "x": 1457,
+       "y": 771,
+       "w": 463,
+       "h": 309
+      }
+     ]
+    },
+    {
+     "reference": [
+      1080,
+      1920
+     ],
+     "unit": "px",
+     "insets": {
+      "top": 288,
+      "right": 192,
+      "bottom": 672,
+      "left": 48
+     },
+     "basis": "published",
+     "source": "youtube-safezones"
+    },
+    {
+     "reference": [
+      1080,
+      1080
+     ],
+     "unit": "px",
+     "insets": {
+      "top": 48,
+      "right": 192,
+      "bottom": 390,
+      "left": 48
+     },
+     "basis": "published",
+     "source": "youtube-safezones",
+     "notches": [
+      {
+       "x": 534,
+       "y": 0,
+       "w": 546,
+       "h": 105
+      }
+     ]
+    }
+   ],
+   "text_limits": {},
+   "notes": [
+    "Skippable after 5 seconds. No maximum length; under 3 minutes is recommended."
+   ],
+   "info": {
+    "resolution_by_ratio": {
+     "16:9": [
+      1920,
+      1080
+     ],
+     "9:16": [
+      1080,
+      1920
+     ],
+     "1:1": [
+      1080,
+      1080
+     ]
+    }
+   }
+  },
+  {
+   "id": "youtube-instream-nonskippable",
+   "platform": "youtube",
+   "name": "YouTube non-skippable in-stream ad",
+   "sources": [
+    "youtube-formats",
+    "google-specs",
+    "youtube-safezones"
+   ],
+   "required": {
+    "containers": [
+     "mp4",
+     "mov",
+     "mpeg",
+     "avi",
+     "wmv",
+     "flv",
+     "webm",
+     "3gp",
+     "mpg"
+    ],
+    "max_bytes": 256000000000,
+    "max_duration_s": 60
+   },
+   "recommended": {
+    "ratios": [
+     "16:9",
+     "9:16",
+     "1:1"
+    ],
+    "min_duration_s": 15
+   },
+   "safe_zones": [
+    {
+     "reference": [
+      1920,
+      1080
+     ],
+     "unit": "px",
+     "insets": {
+      "top": 38,
+      "right": 152,
+      "bottom": 143,
+      "left": 38
+     },
+     "basis": "published",
+     "source": "youtube-safezones",
+     "notches": [
+      {
+       "x": 0,
+       "y": 0,
+       "w": 352,
+       "h": 166
+      },
+      {
+       "x": 1487,
+       "y": 0,
+       "w": 433,
+       "h": 133
+      },
+      {
+       "x": 0,
+       "y": 743,
+       "w": 856,
+       "h": 337
+      },
+      {
+       "x": 1262,
+       "y": 890,
+       "w": 658,
+       "h": 190
+      },
+      {
+       "x": 1457,
+       "y": 771,
+       "w": 463,
+       "h": 309
+      }
+     ]
+    },
+    {
+     "reference": [
+      1080,
+      1920
+     ],
+     "unit": "px",
+     "insets": {
+      "top": 288,
+      "right": 192,
+      "bottom": 672,
+      "left": 48
+     },
+     "basis": "published",
+     "source": "youtube-safezones"
+    },
+    {
+     "reference": [
+      1080,
+      1080
+     ],
+     "unit": "px",
+     "insets": {
+      "top": 48,
+      "right": 192,
+      "bottom": 390,
+      "left": 48
+     },
+     "basis": "published",
+     "source": "youtube-safezones",
+     "notches": [
+      {
+       "x": 534,
+       "y": 0,
+       "w": 546,
+       "h": 105
+      }
+     ]
+    }
+   ],
+   "text_limits": {},
+   "notes": [
+    "The allowed length is 15 to 60 seconds depending on the campaign subtype; confirm yours in Google Ads."
+   ],
+   "info": {
+    "resolution_by_ratio": {
+     "16:9": [
+      1920,
+      1080
+     ]
+    }
+   }
+  },
+  {
+   "id": "youtube-bumper",
+   "platform": "youtube",
+   "name": "YouTube bumper ad",
+   "sources": [
+    "youtube-formats",
+    "google-specs",
+    "youtube-safezones"
+   ],
+   "required": {
+    "containers": [
+     "mp4",
+     "mov",
+     "mpeg",
+     "avi",
+     "wmv",
+     "flv",
+     "webm",
+     "3gp",
+     "mpg"
+    ],
+    "max_bytes": 256000000000,
+    "min_duration_s": 5,
+    "max_duration_s": 6
+   },
+   "recommended": {
+    "ratios": [
+     "16:9",
+     "9:16",
+     "1:1"
+    ]
+   },
+   "safe_zones": [
+    {
+     "reference": [
+      1920,
+      1080
+     ],
+     "unit": "px",
+     "insets": {
+      "top": 38,
+      "right": 152,
+      "bottom": 143,
+      "left": 38
+     },
+     "basis": "published",
+     "source": "youtube-safezones",
+     "notches": [
+      {
+       "x": 0,
+       "y": 0,
+       "w": 352,
+       "h": 166
+      },
+      {
+       "x": 1487,
+       "y": 0,
+       "w": 433,
+       "h": 133
+      },
+      {
+       "x": 0,
+       "y": 743,
+       "w": 856,
+       "h": 337
+      },
+      {
+       "x": 1262,
+       "y": 890,
+       "w": 658,
+       "h": 190
+      },
+      {
+       "x": 1457,
+       "y": 771,
+       "w": 463,
+       "h": 309
+      }
+     ]
+    },
+    {
+     "reference": [
+      1080,
+      1920
+     ],
+     "unit": "px",
+     "insets": {
+      "top": 288,
+      "right": 192,
+      "bottom": 672,
+      "left": 48
+     },
+     "basis": "published",
+     "source": "youtube-safezones"
+    },
+    {
+     "reference": [
+      1080,
+      1080
+     ],
+     "unit": "px",
+     "insets": {
+      "top": 48,
+      "right": 192,
+      "bottom": 390,
+      "left": 48
+     },
+     "basis": "published",
+     "source": "youtube-safezones",
+     "notches": [
+      {
+       "x": 534,
+       "y": 0,
+       "w": 546,
+       "h": 105
+      }
+     ]
+    }
+   ],
+   "text_limits": {},
+   "notes": [],
+   "info": {
+    "resolution_by_ratio": {
+     "16:9": [
+      1920,
+      1080
+     ]
+    }
+   }
+  },
+  {
+   "id": "youtube-shorts",
+   "platform": "youtube",
+   "name": "YouTube Shorts ad",
+   "sources": [
+    "youtube-formats",
+    "google-specs",
+    "youtube-safezones"
+   ],
+   "required": {
+    "containers": [
+     "mp4",
+     "mov",
+     "mpeg",
+     "avi",
+     "wmv",
+     "flv",
+     "webm",
+     "3gp",
+     "mpg"
+    ],
+    "max_bytes": 256000000000
+   },
+   "recommended": {
+    "ratios": [
+     "9:16"
+    ],
+    "max_duration_s": 60,
+    "min_duration_s": 6
+   },
+   "safe_zones": [
+    {
+     "reference": [
+      1080,
+      1920
+     ],
+     "unit": "px",
+     "insets": {
+      "top": 288,
+      "right": 192,
+      "bottom": 672,
+      "left": 48
+     },
+     "basis": "published",
+     "source": "youtube-safezones"
+    }
+   ],
+   "text_limits": {},
+   "notes": [
+    "Recommended under 60 seconds; video reach campaigns list 6 to 60 seconds."
+   ],
+   "info": {
+    "resolution_by_ratio": {
+     "9:16": [
+      1080,
+      1920
+     ]
+    }
+   }
+  },
+  {
+   "id": "linkedin-video",
+   "platform": "linkedin",
+   "name": "LinkedIn video ad (Sponsored Content)",
+   "sources": [
+    "linkedin-video"
+   ],
+   "required": {
+    "containers": [
+     "mp4"
+    ],
+    "video_codecs": [
+     "h264",
+     "vp8"
+    ],
+    "audio_codecs": [
+     "aac",
+     "mpeg4"
+    ],
+    "min_bytes": 75000,
+    "max_bytes": 500000000,
+    "min_duration_s": 3,
+    "max_duration_s": 1800,
+    "max_fps": 30,
+    "max_audio_sample_rate": 64000,
+    "ratios": [
+     "16:9",
+     "1:1",
+     "4:5",
+     "9:16"
+    ],
+    "size_range_by_ratio": {
+     "16:9": [
+      [
+       640,
+       360
+      ],
+      [
+       1920,
+       1080
+      ]
+     ],
+     "1:1": [
+      [
+       360,
+       360
+      ],
+      [
+       1920,
+       1920
+      ]
+     ],
+     "4:5": [
+      [
+       360,
+       450
+      ],
+      [
+       1080,
+       1350
+      ]
+     ],
+     "9:16": [
+      [
+       360,
+       640
+      ],
+      [
+       1080,
+       1920
+      ]
+     ]
+    }
+   },
+   "recommended": {
+    "ratios": [
+     "4:5"
+    ],
+    "max_duration_s": 30,
+    "min_duration_s": 15
+   },
+   "safe_zones": [],
+   "text_limits": {
+    "primary_text": {
+     "max": 150,
+     "level": "recommended"
+    },
+    "headline": {
+     "max": 70,
+     "level": "recommended"
+    }
+   },
+   "notes": [
+    "The help page words frame rate as 'less than 30 FPS'; the checker fails above 30 and warns at exactly 30.",
+    "Captions upload as a separate SRT file with plain text only. In-stream video ads are limited to 90 seconds.",
+    "The text figures are the lengths shown without truncation; the hard limits are 3,000 characters of introductory text and 200 of headline."
+   ],
+   "info": {}
+  },
+  {
+   "id": "snapchat-video",
+   "platform": "snapchat",
+   "name": "Snapchat single video ad with attachment",
+   "sources": [
+    "snap-single",
+    "snap-safezones",
+    "snap-story",
+    "snap-app"
+   ],
+   "required": {
+    "containers": [
+     "mp4",
+     "mov"
+    ],
+    "video_codecs": [
+     "h264"
+    ],
+    "audio_codecs": [
+     "aac",
+     "pcm"
+    ],
+    "audio_channels": 2,
+    "ratios": [
+     "9:16"
+    ],
+    "max_bytes": 1000000000,
+    "max_duration_s": 180,
+    "square_pixels": true
+   },
+   "recommended": {
+    "min_width": 720,
+    "min_height": 1280,
+    "min_audio_kbps": 192,
+    "target_lufs": -16,
+    "min_duration_s": 3
+   },
+   "safe_zones": [
+    {
+     "reference": [
+      1080,
+      1920
+     ],
+     "unit": "percent",
+     "insets": {
+      "top": 10,
+      "right": 6,
+      "bottom": 35,
+      "left": 6
+     },
+     "basis": "published",
+     "source": "snap-safezones",
+     "notches": [
+      {
+       "x": 918,
+       "y": 1056,
+       "w": 162,
+       "h": 864
+      }
+     ],
+     "note": "Bottom right corner: 15 % wide and 45 % high, given here as pixels of the reference canvas."
+    }
+   ],
+   "text_limits": {
+    "brand_name": {
+     "max": 32,
+     "level": "required"
+    },
+    "headline": {
+     "max": 34,
+     "level": "required"
+    }
+   },
+   "notes": [
+    "Video under 3 seconds is looped to reach the 3 second minimum.",
+    "Older Snapchat pages still give smaller pixel margins (150 top and 330 bottom; 450 bottom for collection). The dedicated safe zone page is stricter and is used here. Offer details and dynamic calls to action change the interface: also use the Safe Zone toggle in Ads Manager."
+   ],
+   "info": {
+    "resolution": [
+     1080,
+     1920
+    ]
+   }
+  },
+  {
+   "id": "snapchat-collection",
+   "platform": "snapchat",
+   "name": "Snapchat collection ad",
+   "sources": [
+    "snap-collection",
+    "snap-safezones",
+    "snap-single",
+    "snap-story"
+   ],
+   "required": {
+    "containers": [
+     "mp4",
+     "mov"
+    ],
+    "video_codecs": [
+     "h264"
+    ],
+    "audio_codecs": [
+     "aac",
+     "pcm"
+    ],
+    "audio_channels": 2,
+    "ratios": [
+     "9:16"
+    ],
+    "max_bytes": 1000000000,
+    "max_duration_s": 180,
+    "square_pixels": true
+   },
+   "recommended": {
+    "min_width": 720,
+    "min_height": 1280,
+    "min_audio_kbps": 192,
+    "target_lufs": -16,
+    "min_duration_s": 3
+   },
+   "safe_zones": [
+    {
+     "reference": [
+      1080,
+      1920
+     ],
+     "unit": "percent",
+     "insets": {
+      "top": 10,
+      "right": 6,
+      "bottom": 35,
+      "left": 6
+     },
+     "basis": "published",
+     "source": "snap-safezones",
+     "notches": [
+      {
+       "x": 918,
+       "y": 1056,
+       "w": 162,
+       "h": 864
+      }
+     ],
+     "note": "Bottom right corner: 15 % wide and 45 % high, given here as pixels of the reference canvas."
+    }
+   ],
+   "text_limits": {
+    "brand_name": {
+     "max": 32,
+     "level": "required"
+    },
+    "headline": {
+     "max": 34,
+     "level": "required"
+    }
+   },
+   "notes": [
+    "Video under 3 seconds is looped to reach the 3 second minimum.",
+    "Older Snapchat pages still give smaller pixel margins (150 top and 330 bottom; 450 bottom for collection). The dedicated safe zone page is stricter and is used here. Offer details and dynamic calls to action change the interface: also use the Safe Zone toggle in Ads Manager."
+   ],
+   "info": {
+    "resolution": [
+     1080,
+     1920
+    ]
+   }
+  },
+  {
+   "id": "pinterest-standard-video",
+   "platform": "pinterest",
+   "name": "Pinterest standard width video ad",
+   "sources": [
+    "pinterest-specs",
+    "pinterest-pin"
+   ],
+   "required": {
+    "containers": [
+     "mp4",
+     "mov",
+     "m4v"
+    ],
+    "video_codecs": [
+     "h264",
+     "hevc"
+    ],
+    "max_bytes": 2000000000,
+    "min_duration_s": 4,
+    "max_duration_s": 900,
+    "aspect_above": 0.5,
+    "aspect_below": 1.91
+   },
+   "recommended": {
+    "ratios": [
+     "1:1",
+     "2:3",
+     "4:5",
+     "9:16"
+    ],
+    "min_duration_s": 6,
+    "max_duration_s": 15
+   },
+   "safe_zones": [
+    {
+     "reference": [
+      1080,
+      1920
+     ],
+     "unit": "px",
+     "insets": {
+      "top": 270,
+      "right": 195,
+      "bottom": 790,
+      "left": 65
+     },
+     "basis": "related-format",
+     "source": "pinterest-pin",
+     "note": "Published for Pins in general, not stated for video ads."
+    }
+   ],
+   "text_limits": {
+    "title": {
+     "max": 100,
+     "level": "required"
+    },
+    "description": {
+     "max": 800,
+     "level": "required"
+    }
+   },
+   "notes": [],
+   "info": {
+    "resolution": [
+     1080,
+     1920
+    ]
+   }
+  },
+  {
+   "id": "pinterest-max-width-video",
+   "platform": "pinterest",
+   "name": "Pinterest max. width video ad",
+   "sources": [
+    "pinterest-specs"
+   ],
+   "required": {
+    "containers": [
+     "mp4",
+     "mov",
+     "m4v"
+    ],
+    "video_codecs": [
+     "h264",
+     "hevc"
+    ],
+    "max_bytes": 2000000000,
+    "min_duration_s": 4,
+    "max_duration_s": 900,
+    "aspect_at_least": 1.0
+   },
+   "recommended": {
+    "min_duration_s": 6,
+    "max_duration_s": 15
+   },
+   "safe_zones": [],
+   "text_limits": {
+    "title": {
+     "max": 100,
+     "level": "required"
+    },
+    "description": {
+     "max": 800,
+     "level": "required"
+    }
+   },
+   "notes": [
+    "Cannot be taller than 1:1."
+   ],
+   "info": {}
+  },
+  {
+   "id": "pinterest-idea",
+   "platform": "pinterest",
+   "name": "Pinterest Idea ad video",
+   "sources": [
+    "pinterest-specs"
+   ],
+   "required": {
+    "containers": [
+     "mp4",
+     "mov",
+     "m4v"
+    ],
+    "max_bytes": 2000000000,
+    "video_codecs": [
+     "h264",
+     "hevc"
+    ],
+    "max_duration_s": 300
+   },
+   "recommended": {
+    "ratios": [
+     "9:16"
+    ]
+   },
+   "safe_zones": [
+    {
+     "reference": [
+      1080,
+      1920
+     ],
+     "unit": "px",
+     "insets": {
+      "top": 270,
+      "right": 195,
+      "bottom": 440,
+      "left": 65
+     },
+     "basis": "published",
+     "source": "pinterest-specs"
+    }
+   ],
+   "text_limits": {
+    "title": {
+     "max": 100,
+     "level": "required"
+    },
+    "on_page_text": {
+     "max": 250,
+     "level": "required"
+    }
+   },
+   "notes": [
+    "2 GB applies to iOS and Android; uploads from the web are limited to 100 MB."
+   ],
+   "info": {
+    "resolution": [
+     1080,
+     1920
+    ]
+   }
+  },
+  {
+   "id": "x-video-card",
+   "platform": "x",
+   "name": "X video website or app card",
+   "sources": [
+    "x-ads-api"
+   ],
+   "required": {
+    "containers": [
+     "mp4",
+     "mov"
+    ],
+    "ratios": [
+     "16:9",
+     "1:1"
+    ],
+    "max_bytes": 512000000,
+    "max_duration_s": 1200
+   },
+   "recommended": {},
+   "safe_zones": [],
+   "text_limits": {},
+   "notes": [
+    "Limits are the API defaults for non-Premium accounts. X's help pages refuse automated access, so recommended lengths and captions rules are not recorded here. No safe zone is recorded."
+   ],
+   "info": {}
+  }
+ ]
+}
